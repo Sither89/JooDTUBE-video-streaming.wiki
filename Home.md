@@ -1,7 +1,6 @@
 *Welcome to the JooDTUBE-video-streaming wiki*
 # What is JooDTUBE?
 ![](https://media.discordapp.net/attachments/1013480789062713488/1022162261839712367/unknown.png?width=1440&height=403)
-!https://media.discordapp.net/attachments/1013480789062713488/1022162261839712367/unknown.png?width=1440&height=403!
 
 JooDTUBE คือ เว็บคอร์สเรียนออนไลน์ที่สามารถเข้าเรียนได้ทุกที่ทุกเวลา โดยนักเรียนจะสามารถเข้าเว็บไซต์เพื่อดูวิดีโอในคอร์สรายวิชาต่างๆ ที่ทางสถาบันสอนได้อัปโหลดลงบน Web application JooDTUBE
 
@@ -14,7 +13,8 @@ JooDTUBE คือ เว็บคอร์สเรียนออนไลน�
 
 ### Redesign Home page
 
-!https://cdn.discordapp.com/attachments/904402571358244894/1022407176360308776/unknown.png(img)!
+![](https://cdn.discordapp.com/attachments/904402571358244894/1022407176360308776/unknown.png)
+
 
 
      รายละเอียด Feature : ทำการปรับปรุงหน้า home ของ Web application ใหม่เพื่อเพิ่มความสวยงามและความน่าใช้งานของ 
@@ -28,8 +28,7 @@ Task 2 : Develop : เขียนโค้ดหน้า Front end ให้�
 
 ### Watching video
 
-
-!https://cdn.discordapp.com/attachments/904402571358244894/1022405848905044028/unknown.png(img)!
+![](https://cdn.discordapp.com/attachments/904402571358244894/1022405848905044028/unknown.png)
 
      รายละเอียด Feature : ระบบการดู Video เพื่อให้ User สามารถดูเนืั้อหาที่สนใจได้จาก Web application JoodTUBE
 
@@ -52,8 +51,7 @@ Task 7 : Test : เขียน Test Step ระหว่างรอหน้�
 
 ### Upload Video
 
-
-!https://cdn.discordapp.com/attachments/904402571358244894/1022405909722451988/unknown.png(img)!
+![](https://cdn.discordapp.com/attachments/904402571358244894/1022405909722451988/unknown.png)
 
      รายละเอียด Feature : ระบบการ Upload video เพื่อให้ Admin หรือ ผู้ดูแลสามารถเพิ่ม Video ต่างๆขึ้นสู่เว็ปไซต์ได้
 
@@ -72,8 +70,7 @@ Task 5 : Test : เขียน Test Step ระหว่างรอหน้�
 
 ### Log in
 
-
-!https://cdn.discordapp.com/attachments/904402571358244894/1022405762108108840/unknown.png(img)!
+![](https://cdn.discordapp.com/attachments/904402571358244894/1022405762108108840/unknown.png)
 
      รายละเอียด Feature : ระบบสำหรับการยืนยันตัวตนสำหรับ User ทั่วไป รวมไปถึง Admin เพื่อปลดล็อคการใช้งานบางประเภท และช่วยเพิ่มในเรื่องความปลอดภัยของการระบุตัวตน
 
