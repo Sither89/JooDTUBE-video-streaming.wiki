@@ -1,6 +1,6 @@
 *Welcome to the JooDTUBE-video-streaming wiki*
 # What is JooDTUBE?
-
+![](https://media.discordapp.net/attachments/1013480789062713488/1022162261839712367/unknown.png?width=1440&height=403)
 !https://media.discordapp.net/attachments/1013480789062713488/1022162261839712367/unknown.png?width=1440&height=403!
 
 JooDTUBE คือ เว็บคอร์สเรียนออนไลน์ที่สามารถเข้าเรียนได้ทุกที่ทุกเวลา โดยนักเรียนจะสามารถเข้าเว็บไซต์เพื่อดูวิดีโอในคอร์สรายวิชาต่างๆ ที่ทางสถาบันสอนได้อัปโหลดลงบน Web application JooDTUBE
