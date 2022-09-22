@@ -3,7 +3,7 @@
 
 ![img](https://cdn.discordapp.com/attachments/1017458084853071882/1022178320055550063/joodtubelogin.png)
 
-JoodTUBE คือ เว็บคอร์สเรียนออนไลน์ที่สามารถเข้าเรียนได้ทุกที่ทุกเวลา โดยนักเรียนจะสามารถเข้าเว็บไซต์เพื่อดูวิดีโอในคอร์สรายวิชาต่างๆ ที่ทางสถาบันสอนได้อัปโหลดลงบน Web application JoodTUBE
+JooDTUBE คือ เว็บคอร์สเรียนออนไลน์ที่สามารถเข้าเรียนได้ทุกที่ทุกเวลา โดยนักเรียนจะสามารถเข้าเว็บไซต์เพื่อดูวิดีโอในคอร์สรายวิชาต่างๆ ที่ทางสถาบันสอนได้อัปโหลดลงบน Web application JooDTUBE
 
 # SPRINT #1 
 ## Feature in sprint #1
@@ -15,7 +15,7 @@ JoodTUBE คือ เว็บคอร์สเรียนออนไลน�
 * Redesign Home page
 
      รายละเอียด Feature : ทำการปรับปรุงหน้า home ของ Web application ใหม่เพื่อเพิ่มความสวยงามและความน่าใช้งานของ 
-Application JoodTUBE
+Web Application JooDTUBE
 
 รายละเอียด Task :  
 * * Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE)
