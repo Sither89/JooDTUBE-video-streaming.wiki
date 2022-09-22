@@ -14,7 +14,6 @@ JoodTUBE คือ เว็บคอร์สเรียนออนไลน�
 
 * Redesign Home page
 
-
      รายละเอียด Feature : ทำการปรับปรุงหน้า home ของ Web application ใหม่เพื่อเพิ่มความสวยงามและความน่าใช้งานของ 
 Application JoodTUBE
 
