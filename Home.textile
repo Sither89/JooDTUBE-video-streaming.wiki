@@ -28,6 +28,9 @@ Task 2 : Develop : เขียนโค้ดหน้า Front end ให้�
 
 * Watching video
 
+
+!https://cdn.discordapp.com/attachments/904402571358244894/1022405848905044028/unknown.png(img)!
+
      รายละเอียด Feature : ระบบการดู Video เพื่อให้ User สามารถดูเนืั้อหาที่สนใจได้จาก Web application JoodTUBE
 
 
@@ -49,6 +52,9 @@ Task 7 : Test : เขียน Test Step ระหว่างรอหน้�
 
 * Upload Video
 
+
+!https://cdn.discordapp.com/attachments/904402571358244894/1022405909722451988/unknown.png(img)!
+
      รายละเอียด Feature : ระบบการ Upload video เพื่อให้ Admin หรือ ผู้ดูแลสามารถเพิ่ม Video ต่างๆขึ้นสู่เว็ปไซต์ได้
 
 
@@ -65,6 +71,9 @@ Task 4 : Develop : เขียนโค้ด Back end สำหรับระ
 Task 5 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
 
 * Log in
+
+
+!https://cdn.discordapp.com/attachments/904402571358244894/1022405762108108840/unknown.png(img)!
 
      รายละเอียด Feature : ระบบสำหรับการยืนยันตัวตนสำหรับ User ทั่วไป รวมไปถึง Admin เพื่อปลดล็อคการใช้งานบางประเภท และช่วยเพิ่มในเรื่องความปลอดภัยของการระบุตัวตน
 
