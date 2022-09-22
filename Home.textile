@@ -27,6 +27,7 @@ Task 2 : Develop : เขียนโค้ดหน้า Front end ให้�
 
      รายละเอียด Feature : ระบบการดู Video เพื่อให้ User สามารถดูเนืั้อหาที่สนใจได้จาก Web application JoodTUBE
 
+
 รายละเอียด Task : 
     
 Task 1 : Design : ออกแบบ UI หน้าระบบดู Video (DONE)
