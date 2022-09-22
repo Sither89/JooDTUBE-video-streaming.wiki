@@ -19,7 +19,7 @@ JoodTUBE คือ เว็บคอร์สเรียนออนไลน�
 Application JoodTUBE
 
 รายละเอียด Task :  
-**  Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE)
+* * Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE)
 
 > Task 2 : Develop : เขียนโค้ดหน้า Front end ให้ตรงตามที่ออกแบบไว้ (DONE)
 
