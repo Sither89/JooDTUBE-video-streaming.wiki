@@ -14,6 +14,9 @@ JooDTUBE คือ เว็บคอร์สเรียนออนไลน�
 
 * Redesign Home page
 
+!https://cdn.discordapp.com/attachments/904402571358244894/1022405457094135808/unknown.png(img)!
+
+
      รายละเอียด Feature : ทำการปรับปรุงหน้า home ของ Web application ใหม่เพื่อเพิ่มความสวยงามและความน่าใช้งานของ 
 Web Application JooDTUBE
 
