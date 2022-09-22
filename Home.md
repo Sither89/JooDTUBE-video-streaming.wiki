@@ -1,4 +1,4 @@
-Welcome to the JooDTUBE-video-streaming wiki!
+``Welcome to the JooDTUBE-video-streaming wiki!
 # What is JooDTUBE?
 
 ![img](https://cdn.discordapp.com/attachments/1017458084853071882/1022178320055550063/joodtubelogin.png)
@@ -12,7 +12,7 @@ SPRINT #1
      4. Login
 
 - Redesign Home page
-     รายละเอียด Feature : ทำการปรับปรุงหน้า home ของ Web application ใหม่เพื่อเพิ่มความสวยงามและความน่าใช้งานของ
+     รายละเอียด Feature : ทำการปรับปรุงหน้า home ของ Web application ใหม่เพื่อเพิ่มความสวยงามและความน่าใช้งานของ `br`
 Application JoodTUBE
      รายละเอียด Task : Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE)
                       Task 2 : Develop : เขียนโค้ดหน้า Front end ให้ตรงตามที่ออกแบบไว้ (DONE)
