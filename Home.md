@@ -1,4 +1,4 @@
-``Welcome to the JooDTUBE-video-streaming wiki!
+*Welcome to the JooDTUBE-video-streaming wiki*
 # What is JooDTUBE?
 
 !https://media.discordapp.net/attachments/1013480789062713488/1022162261839712367/unknown.png?width=1440&height=403!
@@ -12,7 +12,7 @@ JooDTUBE คือ เว็บคอร์สเรียนออนไลน�
 3. Upload video
 4. Login
 
-* Redesign Home page
+### Redesign Home page
 
 !https://cdn.discordapp.com/attachments/904402571358244894/1022407176360308776/unknown.png(img)!
 
@@ -26,7 +26,7 @@ Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้�
 
 Task 2 : Develop : เขียนโค้ดหน้า Front end ให้ตรงตามที่ออกแบบไว้ (DONE)
 
-* Watching video
+### Watching video
 
 
 !https://cdn.discordapp.com/attachments/904402571358244894/1022405848905044028/unknown.png(img)!
@@ -50,7 +50,7 @@ Task 6 : Develop : เขียนโค้ด back end ให้เข้าก
 
 Task 7 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
 
-* Upload Video
+### Upload Video
 
 
 !https://cdn.discordapp.com/attachments/904402571358244894/1022405909722451988/unknown.png(img)!
@@ -70,7 +70,7 @@ Task 4 : Develop : เขียนโค้ด Back end สำหรับระ
 
 Task 5 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
 
-* Log in
+### Log in
 
 
 !https://cdn.discordapp.com/attachments/904402571358244894/1022405762108108840/unknown.png(img)!
@@ -89,7 +89,7 @@ Task 3 : Develop : เขียนโค้ด Back end สำหรับระ
 Task 4 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
 
 
-* ปัญหาที่พบ    
+### ปัญหาที่พบ    
      - หน้าเว็บไซต์ที่ทำการเขียนโค้ดออกมาแล้ว พบว่ามีบางจุดที่ไม่เหมือนตามที่ UI ออกแบบ 
      - มีการคำนวณความยากและเวลาในการทำคลาดเคลื่อนทำให้บาง Task นั้นใช้เวลานานเกินกว่าที่ควรจะเป็น ส่งผลให้ Task ต่อๆมาเกิดความล่าช้าตามมา 
      - QA ยังไม่สามารถ Automate Test  ตัวเว็บไซต์ได้ 
