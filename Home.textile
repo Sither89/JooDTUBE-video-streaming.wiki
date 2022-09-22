@@ -47,6 +47,25 @@ Task 6 : Develop : เขียนโค้ด back end ให้เข้าก
 
 Task 7 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
 
+* Upload Video
+
+     รายละเอียด Feature : ระบบการ Upload video เพื่อให้ Admin หรือ ผู้ดูแลสามารถเพิ่ม Video ต่างๆขึ้นสู่เว็ปไซต์ได้
+
+
+รายละเอียด Task : 
+    
+Task 1 : Design : ออกแบบ UI หน้าระบบ Upload video (DONE)
+
+Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)
+
+Task 3 : Research : ศึกษาเกี่ยวกับระบบ upload video (DONE)
+
+Task 4 : Develop : เขียนโค้ด Back end สำหรับระบบ upload video (DONE)
+
+Task 5 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
+
+
+
 
 
 
