@@ -5,7 +5,7 @@
 
 JoodTUBE คือ เว็บคอร์สเรียนออนไลน์ที่สามารถเข้าเรียนได้ทุกที่ทุกเวลา โดยนักเรียนจะสามารถเข้าเว็บไซต์เพื่อดูวิดีโอในคอร์สรายวิชาต่างๆ ที่ทางสถาบันสอนได้อัปโหลดลงบน Web application JoodTUBE
 
-SPRINT #1 
+# SPRINT #1 
 1. Redesign Home page      
 2. Watching video
 3. Upload video
