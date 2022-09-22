@@ -23,4 +23,25 @@ Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้�
 
 Task 2 : Develop : เขียนโค้ดหน้า Front end ให้ตรงตามที่ออกแบบไว้ (DONE)
 
+* Watching video
+     รายละเอียด Feature : ระบบการดู Video เพื่อให้ User สามารถดูเนืั้อหาที่สนใจได้จาก Web application JoodTUBE
+
+รายละเอียด Task : 
+    
+Task 1 : Design : ออกแบบ UI หน้าระบบดู Video (DONE)
+
+Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)
+
+Task 3 : Research : ศึกษาวิธีการทำ watching video (DONE)
+
+Task 4 : Database : เตรียม database สำหรับเก็บข้อมูลวิดีโอ (DONE)
+
+Task 5 : Develop : เขียนโค้ด back end ให้สามารถดึงข้อมูล video มาจาก database ได้ (DONE)
+
+Task 6 : Develop : เขียนโค้ด back end ให้เข้ากับ front end (DONE)
+
+Task 7 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
+
+
+
 
