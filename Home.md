@@ -124,6 +124,8 @@ Task 9 : Test : ออกแบบ Test case สำหรับการ Test (D
 ![](https://media.discordapp.net/attachments/1031637606166966342/1031637690959007824/unknown.png?width=741&height=671)
 
 
+`รายละเอียด Feature : ระบบสำหรับสมัครสมาชิกเพื่อเข้าใช้ web application JooDTUBE`
+
 รายละเอียด Task :
 
 Task 1 : Design : ออกแบบหน้า UI หน้าระบบ Register (DONE)
@@ -137,6 +139,8 @@ Task 3 : Developer : เตรียม Database สำหรับรองร�
 ### Course playlist video
 ![](https://media.discordapp.net/attachments/1031637606166966342/1031637827450064997/unknown.png?width=678&height=671)
 
+
+`รายละเอียด Feature : ระบบ playlist ที่มีการรวม episode ของ course และการแยกหมวดหมู่ โดยที่เป็นหมวดหมู่เดียวกันและมีเนื้อหาเกี่ยวข้องกัน`
 
 รายละเอียด Task :
 
