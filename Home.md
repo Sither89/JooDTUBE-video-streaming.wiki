@@ -24,7 +24,7 @@ Web Application JooDTUBE
  
 Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE) 
 
-Task 2 : Develop : เขียนโค้ดหน้า Front end ให้ตรงตามที่ออกแบบไว้ (DONE)
+Task 2 : Develop : เขียนโค้ดหน้า Front end ให้ตรงตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
 ### Watching video
 
@@ -37,7 +37,7 @@ Task 2 : Develop : เขียนโค้ดหน้า Front end ให้�
     
 Task 1 : Design : ออกแบบ UI หน้าระบบดู Video (DONE)
 
-Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)
+Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
 Task 3 : Research : ศึกษาวิธีการทำ watching video (DONE)
 
@@ -60,7 +60,7 @@ Task 7 : Test : เขียน Test Step ระหว่างรอหน้�
     
 Task 1 : Design : ออกแบบ UI หน้าระบบ Upload video (DONE)
 
-Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)
+Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
 Task 3 : Research : ศึกษาเกี่ยวกับระบบ upload video (DONE)
 
@@ -80,7 +80,7 @@ Task 5 : Test : เขียน Test Step ระหว่างรอหน้�
     
 Task 1 : Design : ออกแบบ UI หน้า login (DONE) -ปนัดดา
 
-Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)
+Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
 Task 3 : Develop : เขียนโค้ด Back end สำหรับระบบ login (DONE)
 
@@ -130,7 +130,7 @@ Task 9 : Test : ออกแบบ Test case สำหรับการ Test (D
 
 Task 1 : Design : ออกแบบหน้า UI หน้าระบบ Register (DONE)
 
-Task 2 : Developer : เขียนโค้ด front-end ตาม UI ตามที่ออกแบบไว้ (DONE)
+Task 2 : Developer : เขียนโค้ด front-end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
 Task 3 : Developer : เตรียม Database สำหรับรองรับข้อมูลของการสมัคร (DONE)
 
