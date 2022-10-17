@@ -107,7 +107,7 @@ Task 4 : Test : เขียน Test Step ระหว่างรอหน้�
 
 รายละเอียด Task : 
  
-Task 8 : Test : ออกแบบ test case สำหรับการ Test (DONE)
+Task 8 : Test : ออกแบบ test case สำหรับการ Test (DONE) -ปนัดดา
 
 
 
