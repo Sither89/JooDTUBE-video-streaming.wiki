@@ -102,5 +102,6 @@ Task 4 : Test : เขียน Test Step ระหว่างรอหน้�
 3. Register
 4. Course playlist video
 
-
+![](https://media.discordapp.net/attachments/1031637606166966342/1031637690959007824/unknown.png?width=741&height=671)
+![](https://media.discordapp.net/attachments/1031637606166966342/1031637827450064997/unknown.png?width=678&height=671)
 
