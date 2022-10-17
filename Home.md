@@ -95,3 +95,12 @@ Task 4 : Test : เขียน Test Step ระหว่างรอหน้�
 
 
 
+# SPRINT #2
+## Feature in sprint #2
+1. watching video     
+2. upload video
+3. Register
+4. Course playlist video
+
+
+
