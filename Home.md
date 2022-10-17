@@ -22,7 +22,7 @@ Web Application JooDTUBE
 
 รายละเอียด Task : 
  
-Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE)
+Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE) 
 
 Task 2 : Develop : เขียนโค้ดหน้า Front end ให้ตรงตามที่ออกแบบไว้ (DONE)
 
@@ -78,7 +78,7 @@ Task 5 : Test : เขียน Test Step ระหว่างรอหน้�
 
 รายละเอียด Task : 
     
-Task 1 : Design : ออกแบบ UI หน้า login (DONE)
+Task 1 : Design : ออกแบบ UI หน้า login (DONE) -ปนัดดา
 
 Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)
 
@@ -116,7 +116,7 @@ Task 8 : Test : ออกแบบ test case สำหรับการ Test (D
 
 รายละเอียด Task :
  
-Task 9 : Test : ออกแบบ Test case สำหรับการ Test (DONE)
+Task 9 : Test : ออกแบบ Test case สำหรับการ Test (DONE) -ปนัดดา
 
 
 
@@ -144,7 +144,7 @@ Task 3 : Developer : เตรียม Database สำหรับรองร�
 
 รายละเอียด Task :
 
-Task 1 : Design : ออกแบบหน้าต่าง ของระบบ Playlist (DONE)
+Task 1 : Design : ออกแบบหน้าต่าง ของระบบ Playlist (DONE) -ปนัดดา
 
 
 ## ปัญหาที่พบ    
