@@ -22,7 +22,7 @@ Web Application JooDTUBE
 
 รายละเอียด Task : 
  
-Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE) 
+Task 1 : Design : ออกแบบ UI สำหรับ Re design หน้า Home page (DONE) -ปนัดดา
 
 Task 2 : Develop : เขียนโค้ดหน้า Front end ให้ตรงตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
@@ -35,7 +35,7 @@ Task 2 : Develop : เขียนโค้ดหน้า Front end ให้�
 
 รายละเอียด Task : 
     
-Task 1 : Design : ออกแบบ UI หน้าระบบดู Video (DONE)
+Task 1 : Design : ออกแบบ UI หน้าระบบดู Video (DONE)-ปนัดดา
 
 Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
@@ -47,7 +47,7 @@ Task 5 : Develop : เขียนโค้ด back end ให้สามาร
 
 Task 6 : Develop : เขียนโค้ด back end ให้เข้ากับ front end (DONE)
 
-Task 7 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
+Task 7 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)-ปนัดดา
 
 ### Upload Video
 
@@ -58,7 +58,7 @@ Task 7 : Test : เขียน Test Step ระหว่างรอหน้�
 
 รายละเอียด Task : 
     
-Task 1 : Design : ออกแบบ UI หน้าระบบ Upload video (DONE)
+Task 1 : Design : ออกแบบ UI หน้าระบบ Upload video (DONE)-ปนัดดา
 
 Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
@@ -66,7 +66,7 @@ Task 3 : Research : ศึกษาเกี่ยวกับระบบ uploa
 
 Task 4 : Develop : เขียนโค้ด Back end สำหรับระบบ upload video (DONE)
 
-Task 5 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
+Task 5 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)-ปนัดดา
 
 ### Log in
 
@@ -84,7 +84,7 @@ Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตาม�
 
 Task 3 : Develop : เขียนโค้ด Back end สำหรับระบบ login (DONE)
 
-Task 4 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)
+Task 4 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)-ปนัดดา
 
 
 ## ปัญหาที่พบ    
@@ -128,7 +128,7 @@ Task 9 : Test : ออกแบบ Test case สำหรับการ Test (D
 
 รายละเอียด Task :
 
-Task 1 : Design : ออกแบบหน้า UI หน้าระบบ Register (DONE)
+Task 1 : Design : ออกแบบหน้า UI หน้าระบบ Register (DONE)-
 
 Task 2 : Developer : เขียนโค้ด front-end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
