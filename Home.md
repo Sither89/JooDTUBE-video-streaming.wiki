@@ -102,11 +102,15 @@ Task 4 : Test : เขียน Test Step ระหว่างรอหน้�
 3. Register
 4. Course playlist video
 
+
 ### watching video
 
 รายละเอียด Task : 
  
 Task 8 : Test : ออกแบบ test case สำหรับการ Test (DONE)
+
+
+
 
 ### upload video
 
@@ -114,8 +118,11 @@ Task 8 : Test : ออกแบบ test case สำหรับการ Test (D
  
 Task 9 : Test : ออกแบบ Test case สำหรับการ Test (DONE)
 
+
+
 ### Register
 ![](https://media.discordapp.net/attachments/1031637606166966342/1031637690959007824/unknown.png?width=741&height=671)
+
 
 รายละเอียด Task :
 
@@ -125,8 +132,11 @@ Task 2 : Developer : เขียนโค้ด front-end ตาม UI ตา�
 
 Task 3 : Developer : เตรียม Database สำหรับรองรับข้อมูลของการสมัคร (DONE)
 
+
+
 ### Course playlist video
 ![](https://media.discordapp.net/attachments/1031637606166966342/1031637827450064997/unknown.png?width=678&height=671)
+
 
 รายละเอียด Task :
 
