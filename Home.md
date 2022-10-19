@@ -109,7 +109,7 @@ Task 4 : Test : เขียน Test Step ระหว่างรอหน้�
  
 Task 8 : Test : ออกแบบ test case สำหรับการ Test (DONE) -ปนัดดา
 
-
+Task 9 : Test :  Automate test สำหรับ back-end ระบบ watching (DONE) -ธีรัตม์
 
 
 ### upload video
@@ -118,7 +118,7 @@ Task 8 : Test : ออกแบบ test case สำหรับการ Test (D
  
 Task 9 : Test : ออกแบบ Test case สำหรับการ Test (DONE) -ปนัดดา
 
-
+Task 10 : Test : Automate test สำหรับ back-end ระบบ Upload (DONE) - ธีรัตม์
 
 ### Register
 ![](https://media.discordapp.net/attachments/1031637606166966342/1031637690959007824/unknown.png?width=741&height=671)
