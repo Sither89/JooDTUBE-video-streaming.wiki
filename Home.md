@@ -82,7 +82,7 @@ Task 1 : Design : ออกแบบ UI หน้า login (DONE) -ปนัด�
 
 Task 2 : Develop : เขียนโค้ด Front end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
-Task 3 : Develop : เขียนโค้ด Back end สำหรับระบบ login (DONE)
+Task 3 : Develop : เขียนโค้ด Back end สำหรับระบบ login (DONE)-ภาสวิชญ์
 
 Task 4 : Test : เขียน Test Step ระหว่างรอหน้าเว็บไซต์ (DONE)-ปนัดดา
 
@@ -128,7 +128,7 @@ Task 9 : Test : ออกแบบ Test case สำหรับการ Test (D
 
 รายละเอียด Task :
 
-Task 1 : Design : ออกแบบหน้า UI หน้าระบบ Register (DONE)-
+Task 1 : Design : ออกแบบหน้า UI หน้าระบบ Register (DONE)-ภาสวิชญ์
 
 Task 2 : Developer : เขียนโค้ด front-end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
