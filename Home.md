@@ -136,7 +136,6 @@ Task 1 : Design : ออกแบบหน้า UI หน้าระบบ Reg
 
 Task 2 : Developer : เขียนโค้ด front-end ตาม UI ตามที่ออกแบบไว้ (DONE)-ก้องภพ
 
-Task 3 : Developer : เตรียม Database สำหรับรองรับข้อมูลของการสมัคร (DONE)
 
 
 
