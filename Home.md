@@ -186,7 +186,15 @@ Task 7 : Test : ทดสอบระบบมีการอัพเดทข�
 
 รายละเอียด Task : 
 
+Task 2 : Developer : เขียน code ตามแบบ ui ของ หน้าต่าง ระบบ Playlist
 
+Task 3: Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend
+
+Task 4 : Developer : เขียน code ดึงวิดีโอที่อยู่ในแท็กหลักสูตรเดียวกันมาทําเป็น Playlist
+
+Task 5 : Test : ออกแบบ Use case สําหรับการ Test
+
+Task 6 : Test : ทดสอบระบบมีการแยกหมวดหมู่ และแยก playlist video
 
 
 
@@ -195,3 +203,18 @@ Task 7 : Test : ทดสอบระบบมีการอัพเดทข�
 
 รายละเอียด Task : 
 
+Task1 : Redesign : หน้า watching video
+
+Task 2 : Develop : เขียน code ตามที่ UI ออกแบบไว้
+
+Task 3 : Research : การดึงข้อมูลของวิดีโอจาก DB
+
+Task 4 : Develop : เขียน code สำหรับการดึงวิดีโอ
+
+Task 5 : Develop : เขียน code สำหรับดึงชื่อคลิป และ ข้อมูลของคลิปจาก DB
+
+Task 6 : Test : ออกแบบ Testcase หน้า Watching
+
+Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้
+
+![](https://cdn.discordapp.com/attachments/1031637606166966342/1045028959605231716/2565-11-24_00.31.48.png)
