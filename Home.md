@@ -228,8 +228,8 @@ Task 4 : Develop : เขียน code สำหรับการดึงว�
 
 Task 5 : Develop : เขียน code สำหรับดึงชื่อคลิป และ ข้อมูลของคลิปจาก DB (DONE) 
 
-Task 6 : Test : ออกแบบ Testcase หน้า Watching (DONE) 
+Task 6 : Test : ออกแบบ Testcase หน้า Watching (DONE) -ปนัดดา
 
-Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้ (DONE) 
+Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้ (DONE) -ปนัดดา
 
 
