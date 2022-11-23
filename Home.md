@@ -218,9 +218,9 @@ Task 2 : Developer : เขียนcode เพื่อที่จะทํา
 
 รายละเอียด Task : 
 
-Task1 : Redesign : หน้า watching video (DONE) 
+Task1 : Redesign : หน้า watching video (DONE) -ปนัดดา
 
-Task 2 : Develop : เขียน code ตามที่ UI ออกแบบไว้ (DONE) 
+Task 2 : Develop : เขียน code ตามที่ UI ออกแบบไว้ (DONE) -ก้องภพ
 
 Task 3 : Research : การดึงข้อมูลของวิดีโอจาก DB (DONE) 
 
