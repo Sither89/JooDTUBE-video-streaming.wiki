@@ -176,9 +176,9 @@ Task 4 : Research : ศึกษาข้อมูลเพื่อที่จ
 
 Task 5 : Developer : เขียนโค้ด Backend เพื่อที่จะทําให้สามารถ สมัครสมาชิกได้ (DONE) 
 
-Task 6 : Test : ออกแบบ Use case สําหรับการ Test
+Task 6 : Test : ออกแบบ Use case สําหรับการ Test (DONE) 
 
-Task 7 : Test : ทดสอบระบบมีการอัพเดทข้อมูลการสมัครสมาชิกใน Database เสร็จสิ้น
+Task 7 : Test : ทดสอบระบบมีการอัพเดทข้อมูลการสมัครสมาชิกใน Database เสร็จสิ้น (DONE) 
 
 
 
@@ -186,35 +186,38 @@ Task 7 : Test : ทดสอบระบบมีการอัพเดทข�
 
 รายละเอียด Task : 
 
-Task 2 : Developer : เขียน code ตามแบบ ui ของ หน้าต่าง ระบบ Playlist
+Task 2 : Developer : เขียน code ตามแบบ ui ของ หน้าต่าง ระบบ Playlist (DONE) 
 
-Task 3: Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend
+Task 3: Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) 
 
-Task 4 : Developer : เขียน code ดึงวิดีโอที่อยู่ในแท็กหลักสูตรเดียวกันมาทําเป็น Playlist
+Task 4 : Developer : เขียน code ดึงวิดีโอที่อยู่ในแท็กหลักสูตรเดียวกันมาทําเป็น Playlist (DONE) 
 
-Task 5 : Test : ออกแบบ Use case สําหรับการ Test
+Task 5 : Test : ออกแบบ Use case สําหรับการ Test (DONE) 
 
-Task 6 : Test : ทดสอบระบบมีการแยกหมวดหมู่ และแยก playlist video
+Task 6 : Test : ทดสอบระบบมีการแยกหมวดหมู่ และแยก playlist video (DONE) 
 
 
 
 
 ### Watching maintenance
 
+![](https://cdn.discordapp.com/attachments/1031637606166966342/1045028959605231716/2565-11-24_00.31.48.png)
+
+
 รายละเอียด Task : 
 
-Task1 : Redesign : หน้า watching video
+Task1 : Redesign : หน้า watching video (DONE) 
 
-Task 2 : Develop : เขียน code ตามที่ UI ออกแบบไว้
+Task 2 : Develop : เขียน code ตามที่ UI ออกแบบไว้ (DONE) 
 
-Task 3 : Research : การดึงข้อมูลของวิดีโอจาก DB
+Task 3 : Research : การดึงข้อมูลของวิดีโอจาก DB (DONE) 
 
-Task 4 : Develop : เขียน code สำหรับการดึงวิดีโอ
+Task 4 : Develop : เขียน code สำหรับการดึงวิดีโอ (DONE) 
 
-Task 5 : Develop : เขียน code สำหรับดึงชื่อคลิป และ ข้อมูลของคลิปจาก DB
+Task 5 : Develop : เขียน code สำหรับดึงชื่อคลิป และ ข้อมูลของคลิปจาก DB (DONE) 
 
-Task 6 : Test : ออกแบบ Testcase หน้า Watching
+Task 6 : Test : ออกแบบ Testcase หน้า Watching (DONE) 
 
-Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้
+Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้ (DONE) 
 
-![](https://cdn.discordapp.com/attachments/1031637606166966342/1045028959605231716/2565-11-24_00.31.48.png)
+
