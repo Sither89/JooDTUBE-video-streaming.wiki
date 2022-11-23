@@ -162,7 +162,8 @@ Task 1 : Design : ออกแบบหน้าต่าง ของระบ�
 ## Feature in sprint #3
 1. Register    
 2. Course
-3. Watching maintenance
+3. Login maintenance
+4. Watching maintenance
 
 
 
@@ -197,6 +198,17 @@ Task 5 : Test : ออกแบบ Use case สําหรับการ Test 
 Task 6 : Test : ทดสอบระบบมีการแยกหมวดหมู่ และแยก playlist video (DONE) 
 
 
+
+
+### Login maintenance
+
+![](https://cdn.discordapp.com/attachments/1031637606166966342/1045040984880324628/2565-11-24_01.19.34.png)
+
+รายละเอียด Task : 
+
+Task 1 : Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend
+
+Task 2 : Developer : เขียนcode เพื่อที่จะทําการเชื่อมต่อระบบกับDatabase และ การLogin
 
 
 ### Watching maintenance
