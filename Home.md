@@ -189,9 +189,9 @@ Task 7 : Test : ทดสอบระบบมีการอัพเดทข�
 
 Task 2 : Developer : เขียน code ตามแบบ ui ของ หน้าต่าง ระบบ Playlist (DONE) 
 
-Task 3: Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) 
+Task 3: Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) -ธีรัตม์
 
-Task 4 : Developer : เขียน code ดึงวิดีโอที่อยู่ในแท็กหลักสูตรเดียวกันมาทําเป็น Playlist (DONE) 
+Task 4 : Developer : เขียน code ดึงวิดีโอที่อยู่ในแท็กหลักสูตรเดียวกันมาทําเป็น Playlist (DONE) -ธีรัตม์
 
 Task 5 : Test : ออกแบบ Use case สําหรับการ Test (DONE) 
 
@@ -222,11 +222,11 @@ Task1 : Redesign : หน้า watching video (DONE) -ปนัดดา
 
 Task 2 : Develop : เขียน code ตามที่ UI ออกแบบไว้ (DONE) -ก้องภพ
 
-Task 3 : Research : การดึงข้อมูลของวิดีโอจาก DB (DONE) 
+Task 3 : Research : การดึงข้อมูลของวิดีโอจาก DB (DONE) -ธีรัตม์
 
-Task 4 : Develop : เขียน code สำหรับการดึงวิดีโอ (DONE) 
+Task 4 : Develop : เขียน code สำหรับการดึงวิดีโอ (DONE) -ธีรัตม์
 
-Task 5 : Develop : เขียน code สำหรับดึงชื่อคลิป และ ข้อมูลของคลิปจาก DB (DONE) 
+Task 5 : Develop : เขียน code สำหรับดึงชื่อคลิป และ ข้อมูลของคลิปจาก DB (DONE) -ธีรัตม์
 
 Task 6 : Test : ออกแบบ Testcase หน้า Watching (DONE) -ปนัดดา
 
