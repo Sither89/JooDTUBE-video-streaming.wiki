@@ -170,11 +170,11 @@ Task 1 : Design : ออกแบบหน้าต่าง ของระบ�
 
 รายละเอียด Task : 
  
-Task 3 : Developer : เตรียม Database สําหรับรองรับข้อมูลของ การสมัครสมาชิก (DONE) 
+Task 3 : Developer : เตรียม Database สําหรับรองรับข้อมูลของ การสมัครสมาชิก (DONE) -ภาสวิชญ์
 
-Task 4 : Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) 
+Task 4 : Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) -ภาสวิชญ์
 
-Task 5 : Developer : เขียนโค้ด Backend เพื่อที่จะทําให้สามารถ สมัครสมาชิกได้ (DONE) 
+Task 5 : Developer : เขียนโค้ด Backend เพื่อที่จะทําให้สามารถ สมัครสมาชิกได้ (DONE) -ภาสวิชญ์
 
 Task 6 : Test : ออกแบบ Use case สําหรับการ Test (DONE) 
 
