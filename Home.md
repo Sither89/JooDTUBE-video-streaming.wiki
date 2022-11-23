@@ -193,9 +193,9 @@ Task 3: Research : ศึกษาข้อมูลเพื่อที่จ�
 
 Task 4 : Developer : เขียน code ดึงวิดีโอที่อยู่ในแท็กหลักสูตรเดียวกันมาทําเป็น Playlist (DONE) -ธีรัตม์
 
-Task 5 : Test : ออกแบบ Use case สําหรับการ Test (DONE) 
+Task 5 : Test : ออกแบบ Test case  (DONE) -ปนัดดา
 
-Task 6 : Test : ทดสอบระบบมีการแยกหมวดหมู่ และแยก playlist video (DONE) 
+Task 6 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้ (DONE) -ปนัดดา 
 
 
 
@@ -227,7 +227,7 @@ Task 4 : Develop : เขียน code สำหรับการดึงว�
 
 Task 5 : Develop : เขียน code สำหรับดึงชื่อคลิป และ ข้อมูลของคลิปจาก DB (DONE) -ธีรัตม์
 
-Task 6 : Test : ออกแบบ Testcase หน้า Watching (DONE) -ปนัดดา
+Task 6 : Test : ออกแบบ Test case หน้า Watching (DONE) -ปนัดดา
 
 Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้ (DONE) -ปนัดดา
 
