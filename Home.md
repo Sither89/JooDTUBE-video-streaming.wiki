@@ -202,7 +202,7 @@ Task 6 : Test : ทดสอบระบบมีการแยกหมวด�
 
 ### Login maintenance
 
-![](https://cdn.discordapp.com/attachments/1031637606166966342/1045040984880324628/2565-11-24_01.19.34.png)
+![](https://cdn.discordapp.com/attachments/1031637606166966342/1045058868130099281/image.png)
 
 รายละเอียด Task : 
 
