@@ -100,7 +100,7 @@ Task 4 : Test : เขียน Test Step ระหว่างรอหน้�
 1. watching video     
 2. upload video
 3. Register
-4. Course playlist video
+4. Course 
 
 
 ### watching video
@@ -139,7 +139,7 @@ Task 2 : Developer : เขียนโค้ด front-end ตาม UI ตา�
 
 
 
-### Course playlist video
+### Course 
 ![](https://media.discordapp.net/attachments/1031637606166966342/1031637827450064997/unknown.png?width=678&height=671)
 
 
@@ -157,4 +157,41 @@ Task 1 : Design : ออกแบบหน้าต่าง ของระบ�
 
 
 
+
+# SPRINT #3
+## Feature in sprint #3
+1. Register    
+2. Course
+3. Watching maintenance
+
+
+
+### Register 
+
+รายละเอียด Task : 
+ 
+Task 3 : Developer : เตรียม Database สําหรับรองรับข้อมูลของ การสมัครสมาชิก (DONE) 
+
+Task 4 : Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) 
+
+Task 5 : Developer : เขียนโค้ด Backend เพื่อที่จะทําให้สามารถ สมัครสมาชิกได้ (DONE) 
+
+Task 6 : Test : ออกแบบ Use case สําหรับการ Test
+
+Task 7 : Test : ทดสอบระบบมีการอัพเดทข้อมูลการสมัครสมาชิกใน Database เสร็จสิ้น
+
+
+
+### Course
+
+รายละเอียด Task : 
+
+
+
+
+
+
+### Watching maintenance
+
+รายละเอียด Task : 
 
