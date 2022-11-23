@@ -207,8 +207,7 @@ Task 6 : Test : ทดสอบระบบมีการแยกหมวด�
 รายละเอียด Task : 
 
 Task 1 : Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) 
-
-Task 2 : Developer : เขียนcode เพื่อที่จะทําการเชื่อมต่อระบบกับDatabase และ การLogin (DONE) 
+Task 3 : Developer : เขียนcode เพื่อที่จะทําการเชื่อมต่อระบบกับDatabase และ การLogin (DONE) 
 
 
 ### Watching maintenance
