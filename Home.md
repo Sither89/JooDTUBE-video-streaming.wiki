@@ -206,8 +206,8 @@ Task 6 : Test : เขียนโค้ด ตาม testcase ที่ออ�
 
 รายละเอียด Task : 
 
-Task 1 : Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) 
-Task 3 : Developer : เขียนcode เพื่อที่จะทําการเชื่อมต่อระบบกับDatabase และ การLogin (DONE) 
+Task 1 : Research : ศึกษาข้อมูลเพื่อที่จะนําไปทํา Backend (DONE) -ภาสวิชญ์
+Task 3 : Developer : เขียนcode เพื่อที่จะทําการเชื่อมต่อระบบกับDatabase และ การLogin (DONE) -ภาสวิชญ์
 
 
 ### Watching maintenance
