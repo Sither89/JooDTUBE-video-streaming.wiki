@@ -231,5 +231,9 @@ Task 6 : Test : ออกแบบ Test case หน้า Watching (DONE) -ป�
 
 Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้ (DONE) -ปนัดดา
 ****ยังใช้ Docker container ยังใช้ไม่ได้****
+## ปัญหาที่พบ    
+     - ยังใช้ Docker container ไม่ได้ 
+     - ใช้งาน Docker ไม่ชำนาญทำให้ต้องใช้เวลาเรียนรู้นาน
+
 
 
