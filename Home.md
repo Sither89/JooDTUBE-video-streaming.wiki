@@ -233,8 +233,8 @@ Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออ�
 
 
 ### Test
-Register test frontend - เมย์ธิชา เอี่ยมเจริญค่ะ
-Register test backend - เมย์ธิชา เอี่ยมเจริญค่ะ
+Register test frontend - เมย์ธิชา เอี่ยมเจริญ  
+Register test backend - เมย์ธิชา เอี่ยมเจริญ  
 
 ## ปัญหาที่พบ    
      - ยังใช้ Docker container ไม่ได้ 
