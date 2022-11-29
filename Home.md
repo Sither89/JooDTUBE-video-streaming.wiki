@@ -230,6 +230,12 @@ Task 5 : Develop : เขียน code สำหรับดึงชื่อ�
 Task 6 : Test : ออกแบบ Test case หน้า Watching (DONE) -ปนัดดา
 
 Task 7 : Test : เขียนโค้ด ตาม testcase ที่ออกแบบไว้ (DONE) -ปนัดดา
+
+
+### Test
+Register test frontend - เมย์ธิชา เอี่ยมเจริญค่ะ
+Register test backend - เมย์ธิชา เอี่ยมเจริญค่ะ
+
 ## ปัญหาที่พบ    
      - ยังใช้ Docker container ไม่ได้ 
      - ใช้งาน Docker ไม่ชำนาญทำให้ต้องใช้เวลาเรียนรู้นาน
